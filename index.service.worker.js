@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798734772|5586592';
+const CACHE_VERSION = '1798734994|5600568';
 /** @type {string} */
 const CACHE_PREFIX = 'DokiVerse-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
